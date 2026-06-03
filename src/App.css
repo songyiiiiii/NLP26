@@ -1,0 +1,364 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+body {
+  background: #0a0a0f;
+  color: #c8d6e5;
+  font-family: var(--font-sans);
+}
+
+/* ========== 主容器：撑满整个视口 ========== */
+.app {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ========== 页面容器：每一页都撑满 ========== */
+.page-content {
+  width: 100%;
+  height: 100%;
+}
+
+/* ========== 每一页基础样式 ========== */
+.page {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ========== 顶部导航栏 ========== */
+.top-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: linear-gradient(180deg, rgba(10,10,15,0.95) 0%, rgba(10,10,15,0) 100%);
+  pointer-events: auto;
+}
+
+.nav-logo {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  color: #c8d6e5;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.nav-link {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: rgba(200, 214, 229, 0.45);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 0;
+  transition: color 0.3s ease;
+  font-family: inherit;
+}
+
+.nav-link:hover {
+  color: #c8d6e5;
+}
+
+.nav-link.active {
+  color: #4a8fa8;
+}
+
+/* ========== 页面指示器 ========== */
+.page-indicator {
+  position: fixed;
+  top: 24px;
+  right: 40px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #4a8fa8;
+  opacity: 0.35;
+  z-index: 100;
+  pointer-events: none;
+}
+
+/* ========== 翻页按钮 ========== */
+.nav {
+  position: fixed;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 16px;
+  z-index: 100;
+}
+
+.nav button {
+  background: rgba(10, 10, 15, 0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(74, 143, 168, 0.25);
+  color: #4a8fa8;
+  padding: 10px 28px;
+  font-size: 11px;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  font-family: inherit;
+}
+
+.nav button:hover:not(:disabled) {
+  border-color: #4a8fa8;
+  background: rgba(74, 143, 168, 0.1);
+}
+
+.nav button:disabled {
+  opacity: 0.1;
+  cursor: default;
+}
+
+/* ========== PAGE 01（首页-左对齐） ========== */
+.page01 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  position: relative;
+  animation: fadeIn 0.8s ease;
+}
+
+/* ========== PAGE 02-06（内容页-居中） ========== */
+
+/* 输入框 */
+.behavior-input {
+  width: 500px;
+  max-width: 80vw;
+  padding: 16px 24px;
+  background: rgba(10, 10, 15, 0.8);
+  border: 1px solid rgba(74, 143, 168, 0.4);
+  color: #c8d6e5;
+  font-size: 18px;
+  font-family: inherit;
+  text-align: center;
+  letter-spacing: 2px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.behavior-input:focus {
+  border-color: #4a8fa8;
+  box-shadow: 0 0 40px rgba(74, 143, 168, 0.1);
+}
+
+.behavior-input::placeholder {
+  color: rgba(74, 143, 168, 0.3);
+}
+
+.input-label {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #4a8fa8;
+  opacity: 0.4;
+  margin-bottom: 16px;
+}
+
+.submit-btn {
+  padding: 12px 36px;
+  background: transparent;
+  border: 1px solid rgba(74, 143, 168, 0.3);
+  color: #4a8fa8;
+  font-size: 12px;
+  letter-spacing: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  margin-top: 16px;
+}
+
+.submit-btn:hover:not(:disabled) {
+  border-color: #4a8fa8;
+  background: rgba(74, 143, 168, 0.08);
+}
+
+.submit-btn:disabled {
+  opacity: 0.4;
+}
+
+/* 文字裂解 */
+.cracking-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 2px;
+  pointer-events: none;
+}
+
+.crack-char {
+  color: #4a8fa8;
+  font-size: 18px;
+  animation: crack 1.5s ease-in forwards;
+  opacity: 0;
+}
+
+@keyframes crack {
+  0% { opacity: 1; transform: translateY(0) rotate(0deg); }
+  100% { opacity: 0; transform: translateY(40px) rotate(15deg); }
+}
+
+/* ========== PAGE 03 ========== */
+.scan-interface {
+  width: 80%;
+  max-width: 800px;
+}
+
+.scan-header {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #4a8fa8;
+  opacity: 0.5;
+  margin-bottom: 40px;
+}
+
+.panels {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.panel {
+  background: rgba(26, 26, 46, 0.5);
+  border: 1px solid rgba(74, 143, 168, 0.15);
+  padding: 20px 24px;
+  animation: slideUp 0.6s ease;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.panel-title {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #4a8fa8;
+  opacity: 0.6;
+  margin-bottom: 14px;
+}
+
+.emotion-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #4a8fa8;
+}
+
+.bar-track {
+  flex: 1;
+  height: 2px;
+  background: rgba(74, 143, 168, 0.1);
+}
+
+.bar-fill {
+  height: 100%;
+  background: #4a8fa8;
+  transition: width 1s ease;
+  box-shadow: 0 0 10px rgba(74, 143, 168, 0.4);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  padding: 4px 12px;
+  border: 1px solid rgba(74, 143, 168, 0.3);
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #4a8fa8;
+}
+
+.emoji-display {
+  display: flex;
+  gap: 20px;
+  font-size: 36px;
+}
+
+.mapped-emoji {
+  animation: popIn 0.5s ease;
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ========== PAGE 04 ========== */
+.page04-container {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* ========== 杂项 ========== */
+::-webkit-scrollbar {
+  display: none;
+}
+
+::selection {
+  background: rgba(74, 143, 168, 0.2);
+  color: #c8d6e5;
+}
+
+/* 扫描线覆盖 */
+.app::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.02) 2px,
+    rgba(0, 0, 0, 0.02) 4px
+  );
+  pointer-events: none;
+  z-index: 999;
+}

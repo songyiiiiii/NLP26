@@ -1,0 +1,2099 @@
+[
+  {
+    "emoji": "🌙",
+    "hexcode": "1F319",
+    "meaning": ["熬夜", "夜晚", "孤独", "失眠", "深夜工作", "夜猫子"],
+    "emotion": ["疲惫", "安静", "忧郁"],
+    "behavior": ["late_work", "night_scroll", "insomnia", "solitude"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "☕",
+    "hexcode": "2615",
+    "meaning": ["咖啡", "提神", "加班", "早晨", "困", "续命"],
+    "emotion": ["疲惫", "依赖"],
+    "behavior": ["caffeine_dependency", "late_work", "morning_routine"],
+    "urban_layer": "consumption",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🍵",
+    "hexcode": "1F375",
+    "meaning": ["茶", "绿茶", "养生", "保温杯", "提神", "下午茶"],
+    "emotion": ["平静", "疲惫"],
+    "behavior": ["caffeine_dependency", "self_care"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🚇",
+    "hexcode": "1F687",
+    "meaning": ["地铁", "通勤", "拥挤", "城市交通", "上下班"],
+    "emotion": ["疲惫", "麻木"],
+    "behavior": ["commute", "urban_mobility"],
+    "urban_layer": "transport",
+    "day_phase": "morning_peak"
+  },
+  {
+    "emoji": "💻",
+    "hexcode": "1F4BB",
+    "meaning": ["工作", "电脑", "办公", "加班", "屏幕", "码农", "远程办公"],
+    "emotion": ["疲惫", "专注"],
+    "behavior": ["screen_time", "work_confinement", "late_work"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "📱",
+    "hexcode": "1F4F1",
+    "meaning": ["手机", "社交媒体", "刷屏", "通知", "依赖", "刷视频", "低头族", "屏幕时间"],
+    "emotion": ["焦虑", "依赖", "分心"],
+    "behavior": ["night_scroll", "social_media", "screen_time", "digital_attachment"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "😫",
+    "hexcode": "1F62B",
+    "meaning": ["疲惫", "崩溃", "累", "压力", "撑不住"],
+    "emotion": ["疲惫", "焦虑", "崩溃"],
+    "behavior": ["burnout", "work_confinement"],
+    "urban_layer": "emotion",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "😩",
+    "hexcode": "1F629",
+    "meaning": ["精疲力尽", "累瘫", "心累", "社畜日常"],
+    "emotion": ["疲惫", "沮丧"],
+    "behavior": ["burnout", "work_confinement"],
+    "urban_layer": "emotion",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🛏️",
+    "hexcode": "1F6CF",
+    "meaning": ["床", "睡眠", "休息", "独处", "躺平"],
+    "emotion": ["疲惫", "安静"],
+    "behavior": ["insomnia", "solitude", "rest"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🏢",
+    "hexcode": "1F3E2",
+    "meaning": ["办公楼", "公司", "上班", "加班", "写字楼"],
+    "emotion": ["压抑", "麻木"],
+    "behavior": ["work_confinement", "late_work"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🍱",
+    "hexcode": "1F371",
+    "meaning": ["外卖", "便当", "独自吃饭", "便利", "午饭"],
+    "emotion": ["孤独", "便利"],
+    "behavior": ["food_delivery", "solitude", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "💬",
+    "hexcode": "1F4AC",
+    "meaning": ["聊天", "消息", "社交", "微信"],
+    "emotion": ["连接", "焦虑"],
+    "behavior": ["social_media", "digital_attachment"],
+    "urban_layer": "social",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "❤️",
+    "hexcode": "2764",
+    "meaning": ["爱", "点赞", "社交反馈", "喜欢"],
+    "emotion": ["渴望", "满足"],
+    "behavior": ["social_media", "digital_attachment", "validation_seeking"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🔔",
+    "hexcode": "1F514",
+    "meaning": ["通知", "提醒", "打断", "焦虑", "消息提示"],
+    "emotion": ["焦虑", "紧张"],
+    "behavior": ["notification_loop", "digital_attachment"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🚬",
+    "hexcode": "1F6AC",
+    "meaning": ["抽烟", "休息", "缓解压力", "独处"],
+    "emotion": ["焦虑", "放松"],
+    "behavior": ["stress_relief", "solitude"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "😶",
+    "hexcode": "1F636",
+    "meaning": ["沉默", "无话可说", "社交疲惫", "不想说话"],
+    "emotion": ["麻木", "疲惫"],
+    "behavior": ["social_exhaustion", "solitude"],
+    "urban_layer": "loneliness",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "😶‍🌫️",
+    "hexcode": "1F636 200D 1F32B FE0F",
+    "meaning": ["迷茫", "困惑", "不知所措", "恍惚", "脑雾"],
+    "emotion": ["迷茫", "麻木"],
+    "behavior": ["burnout", "social_exhaustion"],
+    "urban_layer": "emotion",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🫠",
+    "hexcode": "1FAE0",
+    "meaning": ["融化", "崩溃", "撑不住", "社畜"],
+    "emotion": ["崩溃", "疲惫"],
+    "behavior": ["burnout", "work_confinement"],
+    "urban_layer": "emotion",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "😊",
+    "hexcode": "1F60A",
+    "meaning": ["开心", "满足", "社交面具", "微笑"],
+    "emotion": ["满足", "表面快乐"],
+    "behavior": ["social_mask", "social_media"],
+    "urban_layer": "social",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "😴",
+    "hexcode": "1F634",
+    "meaning": ["困", "睡眠不足", "熬夜", "打瞌睡"],
+    "emotion": ["疲惫"],
+    "behavior": ["insomnia", "late_work"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🚗",
+    "hexcode": "1F697",
+    "meaning": ["开车", "通勤", "堵车", "自驾"],
+    "emotion": ["焦虑", "疲惫"],
+    "behavior": ["commute", "urban_mobility"],
+    "urban_layer": "transport",
+    "day_phase": "morning_peak"
+  },
+  {
+    "emoji": "🏃",
+    "hexcode": "1F3C3",
+    "meaning": ["赶路", "匆忙", "运动", "跑步", "来不及"],
+    "emotion": ["焦虑", "紧张"],
+    "behavior": ["commute", "hurry"],
+    "urban_layer": "transport",
+    "day_phase": "morning_peak"
+  },
+  {
+    "emoji": "💰",
+    "hexcode": "1F4B0",
+    "meaning": ["钱", "消费", "工资", "焦虑", "搞钱", "房租"],
+    "emotion": ["焦虑", "渴望"],
+    "behavior": ["consumer_behavior", "financial_stress"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "💸",
+    "hexcode": "1F4B8",
+    "meaning": ["花钱", "烧钱", "月光", "冲动消费", "钱包空空"],
+    "emotion": ["焦虑", "后悔"],
+    "behavior": ["consumer_behavior", "financial_stress"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🛒",
+    "hexcode": "1F6D2",
+    "meaning": ["购物", "消费", "便利店", "买东西"],
+    "emotion": ["满足", "空虚"],
+    "behavior": ["consumer_behavior", "convenience_seeking"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "📊",
+    "hexcode": "1F4CA",
+    "meaning": ["数据", "KPI", "报表", "工作压力", "业绩"],
+    "emotion": ["焦虑", "压抑"],
+    "behavior": ["work_confinement", "performance_pressure"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "📈",
+    "hexcode": "1F4C8",
+    "meaning": ["涨", "业绩上升", "KPI增长", "好消息"],
+    "emotion": ["期待", "焦虑"],
+    "behavior": ["performance_pressure", "work_confinement"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "📉",
+    "hexcode": "1F4C9",
+    "meaning": ["跌", "业绩下降", "KPI不达标", "坏消息", "被批评"],
+    "emotion": ["焦虑", "沮丧"],
+    "behavior": ["performance_pressure", "financial_stress"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🚦",
+    "hexcode": "1F6A6",
+    "meaning": ["红绿灯", "等待", "城市节奏", "堵车"],
+    "emotion": ["麻木", "焦躁"],
+    "behavior": ["commute", "urban_pause"],
+    "urban_layer": "transport",
+    "day_phase": "morning_peak"
+  },
+  {
+    "emoji": "🪟",
+    "hexcode": "1FA9F",
+    "meaning": ["窗户", "眺望", "独处", "被困住", "发呆"],
+    "emotion": ["孤独", "渴望"],
+    "behavior": ["solitude", "urban_isolation"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "💀",
+    "hexcode": "1F480",
+    "meaning": ["死亡", "极度疲惫", "社死", "累死"],
+    "emotion": ["崩溃", "麻木"],
+    "behavior": ["burnout", "social_exhaustion"],
+    "urban_layer": "emotion",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🎧",
+    "hexcode": "1F3A7",
+    "meaning": ["耳机", "隔绝", "沉浸", "通勤", "听歌"],
+    "emotion": ["孤独", "放松"],
+    "behavior": ["urban_isolation", "commute", "solitude"],
+    "urban_layer": "loneliness",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🚴",
+    "hexcode": "1F6B4",
+    "meaning": ["骑车", "外卖配送", "通勤", "共享单车"],
+    "emotion": ["疲惫", "匆忙"],
+    "behavior": ["food_delivery", "commute", "urban_mobility"],
+    "urban_layer": "transport",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🚲",
+    "hexcode": "1F6B2",
+    "meaning": ["自行车", "骑行", "共享单车", "环保"],
+    "emotion": ["自由", "疲惫"],
+    "behavior": ["commute", "urban_mobility"],
+    "urban_layer": "transport",
+    "day_phase": "morning_peak"
+  },
+  {
+    "emoji": "🛴",
+    "hexcode": "1F6F4",
+    "meaning": ["滑板车", "共享电动车", "通勤", "赶路"],
+    "emotion": ["匆忙", "中性"],
+    "behavior": ["commute", "urban_mobility"],
+    "urban_layer": "transport",
+    "day_phase": "morning_peak"
+  },
+  {
+    "emoji": "🌃",
+    "hexcode": "1F303",
+    "meaning": ["城市夜景", "加班", "孤独城市", "夜生活"],
+    "emotion": ["孤独", "疲惫"],
+    "behavior": ["late_work", "urban_isolation", "solitude"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🌆",
+    "hexcode": "1F306",
+    "meaning": ["黄昏城市", "下班", "晚高峰", "归家"],
+    "emotion": ["疲惫", "期待"],
+    "behavior": ["commute", "leave_work"],
+    "urban_layer": "transport",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🌇",
+    "hexcode": "1F307",
+    "meaning": ["日落城市", "下班", "一天结束", "晚霞"],
+    "emotion": ["放松", "疲惫"],
+    "behavior": ["leave_work", "commute"],
+    "urban_layer": "transport",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🏙️",
+    "hexcode": "1F3D9",
+    "meaning": ["城市天际线", "都市", "高楼", "钢筋森林"],
+    "emotion": ["渺小", "孤独"],
+    "behavior": ["urban_isolation", "work_confinement"],
+    "urban_layer": "loneliness",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "⏰",
+    "hexcode": "23F0",
+    "meaning": ["闹钟", "早起", "睡眠不足", "被控制", "迟到"],
+    "emotion": ["焦虑", "疲惫"],
+    "behavior": ["morning_routine", "sleep_deprivation", "time_pressure"],
+    "urban_layer": "labor",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "📞",
+    "hexcode": "1F4DE",
+    "meaning": ["电话", "工作联络", "被打扰", "开会"],
+    "emotion": ["焦虑", "紧张"],
+    "behavior": ["work_confinement", "notification_loop"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "😢",
+    "hexcode": "1F622",
+    "meaning": ["哭泣", "难过", "崩溃", "emo"],
+    "emotion": ["悲伤", "崩溃"],
+    "behavior": ["emotional_breakdown", "solitude"],
+    "urban_layer": "emotion",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "😡",
+    "hexcode": "1F621",
+    "meaning": ["愤怒", "生气", "暴躁", "堵车路怒"],
+    "emotion": ["愤怒", "焦躁"],
+    "behavior": ["anger", "commute_stress"],
+    "urban_layer": "emotion",
+    "day_phase": "morning_peak"
+  },
+  {
+    "emoji": "😤",
+    "hexcode": "1F624",
+    "meaning": ["生气", "不服", "气死了", "暴躁"],
+    "emotion": ["愤怒", "沮丧"],
+    "behavior": ["anger", "commute_stress"],
+    "urban_layer": "emotion",
+    "day_phase": "morning_peak"
+  },
+  {
+    "emoji": "🥱",
+    "hexcode": "1F971",
+    "meaning": ["打哈欠", "困倦", "无聊", "开会", "摸鱼"],
+    "emotion": ["疲惫", "无聊"],
+    "behavior": ["sleep_deprivation", "boreout"],
+    "urban_layer": "emotion",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🤳",
+    "hexcode": "1F933",
+    "meaning": ["自拍", "社交媒体", "展示", "朋友圈"],
+    "emotion": ["焦虑", "渴望关注"],
+    "behavior": ["social_media", "validation_seeking"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🧋",
+    "hexcode": "1F9CB",
+    "meaning": ["奶茶", "外卖", "下午茶", "续命水", "甜", "快乐水"],
+    "emotion": ["满足", "依赖"],
+    "behavior": ["consumer_behavior", "caffeine_dependency", "food_delivery"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🥤",
+    "hexcode": "1F964",
+    "meaning": ["饮料", "可乐", "汽水", "肥宅快乐水"],
+    "emotion": ["满足", "依赖"],
+    "behavior": ["consumer_behavior", "convenience_seeking"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🧃",
+    "hexcode": "1F9C3",
+    "meaning": ["果汁", "饮料", "便利店", "解渴"],
+    "emotion": ["便利", "满足"],
+    "behavior": ["consumer_behavior", "convenience_seeking"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🍺",
+    "hexcode": "1F37A",
+    "meaning": ["啤酒", "喝酒", "下班", "社交", "应酬", "买醉"],
+    "emotion": ["放松", "逃避", "孤独"],
+    "behavior": ["social_drinking", "stress_relief"],
+    "urban_layer": "social",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🍷",
+    "hexcode": "1F377",
+    "meaning": ["红酒", "独饮", "放松", "晚上", "小酌"],
+    "emotion": ["放松", "孤独"],
+    "behavior": ["stress_relief", "solitude"],
+    "urban_layer": "loneliness",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🥃",
+    "hexcode": "1F943",
+    "meaning": ["威士忌", "烈酒", "买醉", "借酒消愁"],
+    "emotion": ["逃避", "悲伤"],
+    "behavior": ["stress_relief", "escape"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🏠",
+    "hexcode": "1F3E0",
+    "meaning": ["家", "回家", "休息", "宅", "安全区"],
+    "emotion": ["安心", "孤独"],
+    "behavior": ["rest", "solitude", "home_isolation"],
+    "urban_layer": "loneliness",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🛋️",
+    "hexcode": "1F6CB",
+    "meaning": ["沙发", "宅家", "躺", "刷手机", "懒"],
+    "emotion": ["放松", "无聊"],
+    "behavior": ["rest", "night_scroll"],
+    "urban_layer": "loneliness",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🛌",
+    "hexcode": "1F6CC",
+    "meaning": ["躺床", "休息", "赖床", "不想动", "躺平"],
+    "emotion": ["疲惫", "逃避"],
+    "behavior": ["rest", "insomnia", "lying_flat"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🚌",
+    "hexcode": "1F68C",
+    "meaning": ["公交", "巴士", "通勤", "等车", "挤公交"],
+    "emotion": ["疲惫", "麻木", "焦虑"],
+    "behavior": ["commute", "urban_mobility"],
+    "urban_layer": "transport",
+    "day_phase": "morning_peak"
+  },
+  {
+    "emoji": "🚕",
+    "hexcode": "1F695",
+    "meaning": ["出租车", "打车", "网约车", "滴滴", "赶时间"],
+    "emotion": ["匆忙", "焦虑"],
+    "behavior": ["commute", "hurry"],
+    "urban_layer": "transport",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "✈️",
+    "hexcode": "2708",
+    "meaning": ["飞机", "出差", "旅行", "机场", "延误", "离开"],
+    "emotion": ["疲惫", "期待", "焦虑"],
+    "behavior": ["business_travel", "escape"],
+    "urban_layer": "transport",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🚄",
+    "hexcode": "1F684",
+    "meaning": ["高铁", "火车", "出差", "旅行", "回家"],
+    "emotion": ["期待", "疲惫"],
+    "behavior": ["business_travel", "escape", "commute"],
+    "urban_layer": "transport",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🏥",
+    "hexcode": "1F3E5",
+    "meaning": ["医院", "看病", "健康焦虑", "体检", "挂号", "排队"],
+    "emotion": ["焦虑", "恐惧", "疲惫"],
+    "behavior": ["health_anxiety", "urban_stress"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "💊",
+    "hexcode": "1F48A",
+    "meaning": ["药", "生病", "保健品", "褪黑素", "安眠药", "感冒药"],
+    "emotion": ["疲惫", "依赖", "脆弱"],
+    "behavior": ["health_anxiety", "sleep_aid"],
+    "urban_layer": "consumption",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "💉",
+    "hexcode": "1F489",
+    "meaning": ["打针", "注射", "看病", "输液", "疫苗"],
+    "emotion": ["恐惧", "焦虑"],
+    "behavior": ["health_anxiety", "sick"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🩹",
+    "hexcode": "1FA79",
+    "meaning": ["创可贴", "受伤", "小伤", "自愈"],
+    "emotion": ["脆弱", "自愈"],
+    "behavior": ["self_care", "sick"],
+    "urban_layer": "emotion",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🧘",
+    "hexcode": "1F9D8",
+    "meaning": ["冥想", "瑜伽", "解压", "健身", "正念", "拉伸", "放松"],
+    "emotion": ["平静", "焦虑", "放松"],
+    "behavior": ["stress_relief", "self_care"],
+    "urban_layer": "emotion",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🏋️",
+    "hexcode": "1F3CB",
+    "meaning": ["健身", "撸铁", "运动", "自律", "举铁", "健身房"],
+    "emotion": ["充实", "疲惫", "自信"],
+    "behavior": ["self_care", "body_discipline"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🍜",
+    "hexcode": "1F35C",
+    "meaning": ["拉面", "外卖", "独自吃饭", "速食", "泡面", "深夜食堂"],
+    "emotion": ["满足", "孤独"],
+    "behavior": ["food_delivery", "solitude", "convenience_seeking"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🥡",
+    "hexcode": "1F961",
+    "meaning": ["外卖盒", "外卖", "打包", "独自吃饭", "剩饭"],
+    "emotion": ["孤独", "便利"],
+    "behavior": ["food_delivery", "solitude"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🛍️",
+    "hexcode": "1F6CD",
+    "meaning": ["购物袋", "逛街", "消费", "商场", "血拼", "买买买"],
+    "emotion": ["满足", "空虚", "兴奋"],
+    "behavior": ["consumer_behavior", "retail_therapy"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "💳",
+    "hexcode": "1F4B3",
+    "meaning": ["信用卡", "消费", "账单", "月光", "刷卡", "支付"],
+    "emotion": ["焦虑", "麻木"],
+    "behavior": ["consumer_behavior", "financial_stress"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "📺",
+    "hexcode": "1F4FA",
+    "meaning": ["追剧", "看剧", "电视", "综艺", "b站", "宅家", "晚上"],
+    "emotion": ["放松", "逃避"],
+    "behavior": ["escape", "night_routine", "digital_attachment"],
+    "urban_layer": "loneliness",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🎮",
+    "hexcode": "1F3AE",
+    "meaning": ["游戏", "打游戏", "逃避", "宅", "电竞", "主机", "switch"],
+    "emotion": ["放松", "逃避", "兴奋"],
+    "behavior": ["escape", "night_routine", "digital_attachment"],
+    "urban_layer": "loneliness",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "📚",
+    "hexcode": "1F4DA",
+    "meaning": ["书", "学习", "考试", "充电", "阅读", "备考"],
+    "emotion": ["焦虑", "充实", "疲惫"],
+    "behavior": ["self_improvement", "study"],
+    "urban_layer": "labor",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "📖",
+    "hexcode": "1F4D6",
+    "meaning": ["看书", "阅读", "独处", "充电"],
+    "emotion": ["安静", "充实"],
+    "behavior": ["self_improvement", "solitude"],
+    "urban_layer": "loneliness",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "✍️",
+    "hexcode": "270D",
+    "meaning": ["写字", "记笔记", "工作", "会议记录", "做作业", "签名"],
+    "emotion": ["专注", "疲惫"],
+    "behavior": ["work_confinement", "study"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🗂️",
+    "hexcode": "1F5C2",
+    "meaning": ["文件夹", "整理", "工作", "归档", "表格"],
+    "emotion": ["麻木", "专注"],
+    "behavior": ["work_confinement", "organizing"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "📁",
+    "hexcode": "1F4C1",
+    "meaning": ["文件夹", "文件", "整理", "办公"],
+    "emotion": ["麻木", "中性"],
+    "behavior": ["work_confinement", "organizing"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "📂",
+    "hexcode": "1F4C2",
+    "meaning": ["打开文件夹", "翻文件", "查找", "办公"],
+    "emotion": ["焦虑", "专注"],
+    "behavior": ["work_confinement", "organizing"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "📝",
+    "hexcode": "1F4DD",
+    "meaning": ["备忘录", "待办", "计划", "记录", "todo"],
+    "emotion": ["焦虑", "有序"],
+    "behavior": ["work_confinement", "time_pressure", "organizing"],
+    "urban_layer": "labor",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "📋",
+    "hexcode": "1F4CB",
+    "meaning": ["剪贴板", "清单", "任务", "检查", "待办事项"],
+    "emotion": ["有序", "焦虑"],
+    "behavior": ["work_confinement", "time_pressure"],
+    "urban_layer": "labor",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🔋",
+    "hexcode": "1F50B",
+    "meaning": ["电池", "电量不足", "焦虑", "充电", "充电宝"],
+    "emotion": ["焦虑"],
+    "behavior": ["digital_attachment", "battery_anxiety"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "📶",
+    "hexcode": "1F4F6",
+    "meaning": ["信号", "WiFi", "连接", "网络", "断网"],
+    "emotion": ["焦虑", "依赖"],
+    "behavior": ["digital_attachment", "connectivity_anxiety"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🔌",
+    "hexcode": "1F50C",
+    "meaning": ["插头", "充电", "连接", "找插座"],
+    "emotion": ["焦虑", "依赖"],
+    "behavior": ["digital_attachment", "battery_anxiety"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🧻",
+    "hexcode": "1F9FB",
+    "meaning": ["纸巾", "擦泪", "崩溃", "感冒"],
+    "emotion": ["悲伤", "疲惫"],
+    "behavior": ["emotional_breakdown", "sick"],
+    "urban_layer": "emotion",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🤒",
+    "hexcode": "1F912",
+    "meaning": ["生病", "发烧", "请假", "不舒服", "感冒"],
+    "emotion": ["疲惫", "脆弱"],
+    "behavior": ["sick", "rest"],
+    "urban_layer": "emotion",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🤧",
+    "hexcode": "1F927",
+    "meaning": ["打喷嚏", "感冒", "鼻炎", "不舒服", "请假"],
+    "emotion": ["疲惫", "烦躁"],
+    "behavior": ["sick", "rest"],
+    "urban_layer": "emotion",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "😷",
+    "hexcode": "1F637",
+    "meaning": ["戴口罩", "生病", "防护", "社恐", "花粉症", "过敏"],
+    "emotion": ["焦虑", "孤独"],
+    "behavior": ["sick", "urban_isolation", "social_anxiety"],
+    "urban_layer": "emotion",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🥺",
+    "hexcode": "1F97A",
+    "meaning": ["恳求", "委屈", "心软", "想要", "撒娇"],
+    "emotion": ["脆弱", "渴望"],
+    "behavior": ["validation_seeking", "emotional_expression"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "😭",
+    "hexcode": "1F62D",
+    "meaning": ["大哭", "崩溃", "感动", "破防", "受不了"],
+    "emotion": ["崩溃", "感动"],
+    "behavior": ["emotional_breakdown", "catharsis"],
+    "urban_layer": "emotion",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🤯",
+    "hexcode": "1F92F",
+    "meaning": ["爆炸头", "震惊", "信息过载", "脑子炸了"],
+    "emotion": ["震惊", "崩溃"],
+    "behavior": ["information_overload", "burnout"],
+    "urban_layer": "emotion",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "😰",
+    "hexcode": "1F630",
+    "meaning": ["焦虑", "紧张", "担心", "压力大", "不安"],
+    "emotion": ["焦虑", "紧张"],
+    "behavior": ["anxiety", "work_confinement"],
+    "urban_layer": "emotion",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "😵",
+    "hexcode": "1F635",
+    "meaning": ["头晕", "晕了", "过度工作", "脑力枯竭"],
+    "emotion": ["疲惫", "迷糊"],
+    "behavior": ["burnout", "information_overload"],
+    "urban_layer": "emotion",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "😵‍💫",
+    "hexcode": "1F635 200D 1F4AB",
+    "meaning": ["眼冒金星", "晕眩", "累到眼花", "撑不住了"],
+    "emotion": ["疲惫", "崩溃"],
+    "behavior": ["burnout", "information_overload"],
+    "urban_layer": "emotion",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "😮‍💨",
+    "hexcode": "1F62E 200D 1F4A8",
+    "meaning": ["叹气", "松口气", "心累", "无奈", "如释重负"],
+    "emotion": ["疲惫", "无奈", "放松"],
+    "behavior": ["stress_relief", "burnout", "emotional_expression"],
+    "urban_layer": "emotion",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🫩",
+    "hexcode": "1FAE9",
+    "meaning": ["眼袋", "熬夜脸", "睡眠不足", "社畜脸"],
+    "emotion": ["疲惫", "崩溃"],
+    "behavior": ["sleep_deprivation", "late_work", "insomnia"],
+    "urban_layer": "emotion",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🥲",
+    "hexcode": "1F972",
+    "meaning": ["含泪微笑", "苦中作乐", "表面坚强", "社畜微笑"],
+    "emotion": ["苦涩", "表面快乐"],
+    "behavior": ["social_mask", "emotional_expression"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "😑",
+    "hexcode": "1F611",
+    "meaning": ["无语", "面无表情", "周一综合症", "生无可恋"],
+    "emotion": ["麻木", "无奈"],
+    "behavior": ["social_exhaustion", "boreout"],
+    "urban_layer": "emotion",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🙃",
+    "hexcode": "1F643",
+    "meaning": ["倒笑脸", "讽刺", "苦笑", "表面开心", "假笑"],
+    "emotion": ["讽刺", "无奈"],
+    "behavior": ["social_mask", "emotional_expression"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🧠",
+    "hexcode": "1F9E0",
+    "meaning": ["大脑", "思考", "过载", "烧脑", "用脑过度", "智商"],
+    "emotion": ["专注", "疲惫"],
+    "behavior": ["information_overload", "work_confinement"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "💡",
+    "hexcode": "1F4A1",
+    "meaning": ["灵感", "想法", "创意", "突然想到", "方案"],
+    "emotion": ["兴奋", "专注"],
+    "behavior": ["work_confinement", "creativity"],
+    "urban_layer": "labor",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "👀",
+    "hexcode": "1F440",
+    "meaning": ["眼睛", "观察", "吃瓜", "熬夜"],
+    "emotion": ["好奇", "疲惫"],
+    "behavior": ["social_media", "night_scroll"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🔥",
+    "hexcode": "1F525",
+    "meaning": ["火", "热门", "加班", "忙碌", "爆肝", "紧急", "火烧眉毛"],
+    "emotion": ["紧张", "兴奋", "焦虑"],
+    "behavior": ["late_work", "busy", "hustle"],
+    "urban_layer": "labor",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "❄️",
+    "hexcode": "2744",
+    "meaning": ["冷", "冷漠", "孤独", "冬天", "下雪", "不想出门"],
+    "emotion": ["孤独", "平静"],
+    "behavior": ["solitude", "urban_isolation"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🌧️",
+    "hexcode": "1F327",
+    "meaning": ["下雨", "阴天", "心情不好", "通勤困难", "潮湿"],
+    "emotion": ["忧郁", "疲惫"],
+    "behavior": ["mood_low", "commute"],
+    "urban_layer": "loneliness",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "☀️",
+    "hexcode": "2600",
+    "meaning": ["太阳", "晴天", "心情好", "周末", "好天气"],
+    "emotion": ["开心", "放松"],
+    "behavior": ["rest", "outdoor"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🌈",
+    "hexcode": "1F308",
+    "meaning": ["彩虹", "雨过天晴", "希望", "好运"],
+    "emotion": ["开心", "希望"],
+    "behavior": ["mood_high", "outdoor"],
+    "urban_layer": "emotion",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "⛈️",
+    "hexcode": "26C8",
+    "meaning": ["雷雨", "坏天气", "通勤噩梦", "心情糟"],
+    "emotion": ["焦虑", "忧郁"],
+    "behavior": ["mood_low", "commute"],
+    "urban_layer": "loneliness",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🌁",
+    "hexcode": "1F301",
+    "meaning": ["雾天", "迷茫", "看不清前方", "城市雾霾"],
+    "emotion": ["迷茫", "忧郁"],
+    "behavior": ["mood_low", "commute"],
+    "urban_layer": "transport",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🧳",
+    "hexcode": "1F9F3",
+    "meaning": ["行李箱", "出差", "旅行", "逃离", "收拾行李"],
+    "emotion": ["疲惫", "期待"],
+    "behavior": ["business_travel", "escape"],
+    "urban_layer": "transport",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🎯",
+    "hexcode": "1F3AF",
+    "meaning": ["目标", "KPI", "压力", "达标", "业绩", "OKR"],
+    "emotion": ["焦虑", "专注", "压力"],
+    "behavior": ["performance_pressure", "work_confinement"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🧩",
+    "hexcode": "1F9E9",
+    "meaning": ["拼图", "解谜", "烧脑", "工作"],
+    "emotion": ["专注", "疲惫"],
+    "behavior": ["work_confinement", "problem_solving"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🗓️",
+    "hexcode": "1F5D3",
+    "meaning": ["日历", "日程", "会议", "deadline", "ddl"],
+    "emotion": ["焦虑", "忙碌"],
+    "behavior": ["time_pressure", "work_confinement"],
+    "urban_layer": "labor",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "📧",
+    "hexcode": "1F4E7",
+    "meaning": ["邮件", "工作消息", "未读", "加班", "收件箱"],
+    "emotion": ["焦虑", "疲惫"],
+    "behavior": ["work_confinement", "notification_loop"],
+    "urban_layer": "labor",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🖥️",
+    "hexcode": "1F5A5",
+    "meaning": ["台式电脑", "办公", "屏幕", "加班"],
+    "emotion": ["疲惫", "专注"],
+    "behavior": ["screen_time", "work_confinement"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "⌨️",
+    "hexcode": "2328",
+    "meaning": ["键盘", "打字", "办公", "码字", "敲代码"],
+    "emotion": ["专注", "疲惫"],
+    "behavior": ["screen_time", "work_confinement"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🖱️",
+    "hexcode": "1F5B1",
+    "meaning": ["鼠标", "电脑", "办公", "点击"],
+    "emotion": ["麻木", "专注"],
+    "behavior": ["screen_time", "work_confinement"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "⌚",
+    "hexcode": "231A",
+    "meaning": ["手表", "时间", "催促", "迟到", "智能手表", "心率"],
+    "emotion": ["焦虑", "匆忙"],
+    "behavior": ["time_pressure", "hurry", "health_anxiety"],
+    "urban_layer": "labor",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "⏳",
+    "hexcode": "23F3",
+    "meaning": ["沙漏", "时间流逝", "等待", "deadline", "倒计时"],
+    "emotion": ["焦虑", "紧迫"],
+    "behavior": ["time_pressure", "hurry"],
+    "urban_layer": "labor",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "⏱️",
+    "hexcode": "23F1",
+    "meaning": ["秒表", "计时", "紧迫", "争分夺秒"],
+    "emotion": ["紧张", "焦虑"],
+    "behavior": ["time_pressure", "hurry"],
+    "urban_layer": "labor",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🛁",
+    "hexcode": "1F6C1",
+    "meaning": ["泡澡", "洗澡", "放松", "解压", "热水"],
+    "emotion": ["放松", "安静"],
+    "behavior": ["self_care", "stress_relief"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🧹",
+    "hexcode": "1F9F9",
+    "meaning": ["打扫", "做家务", "清洁", "整理", "大扫除"],
+    "emotion": ["疲惫", "满足"],
+    "behavior": ["domestic_labor", "rest"],
+    "urban_layer": "loneliness",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🧼",
+    "hexcode": "1F9FC",
+    "meaning": ["肥皂", "洗手", "清洁", "消毒"],
+    "emotion": ["平静", "中性"],
+    "behavior": ["self_care", "domestic_labor"],
+    "urban_layer": "loneliness",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🫥",
+    "hexcode": "1FAE5",
+    "meaning": ["隐身", "消失", "不想存在", "社恐发作"],
+    "emotion": ["孤独", "焦虑"],
+    "behavior": ["social_exhaustion", "urban_isolation"],
+    "urban_layer": "loneliness",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🫡",
+    "hexcode": "1FAE1",
+    "meaning": ["致敬", "收到", "服从", "社畜敬礼"],
+    "emotion": ["麻木", "讽刺"],
+    "behavior": ["work_confinement", "social_mask"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🤝",
+    "hexcode": "1F91D",
+    "meaning": ["握手", "合作", "商务", "社交", "见面"],
+    "emotion": ["中立", "职业"],
+    "behavior": ["work_confinement", "social_obligation"],
+    "urban_layer": "social",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "👋",
+    "hexcode": "1F44B",
+    "meaning": ["打招呼", "再见", "下班", "离开"],
+    "emotion": ["放松", "中性"],
+    "behavior": ["social_obligation", "leave_work"],
+    "urban_layer": "social",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "💼",
+    "hexcode": "1F4BC",
+    "meaning": ["公文包", "上班", "面试", "求职", "通勤"],
+    "emotion": ["焦虑", "正式"],
+    "behavior": ["work_confinement", "commute"],
+    "urban_layer": "labor",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "👔",
+    "hexcode": "1F454",
+    "meaning": ["领带", "正装", "上班", "面试", "正式场合"],
+    "emotion": ["压抑", "正式"],
+    "behavior": ["work_confinement", "social_mask"],
+    "urban_layer": "labor",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🧥",
+    "hexcode": "1F9E5",
+    "meaning": ["外套", "出门", "冷", "冬天", "上班"],
+    "emotion": ["中性", "疲惫"],
+    "behavior": ["commute", "urban_mobility"],
+    "urban_layer": "transport",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🌂",
+    "hexcode": "1F302",
+    "meaning": ["雨伞", "下雨", "出门", "忘记带伞"],
+    "emotion": ["烦躁", "无奈"],
+    "behavior": ["commute", "urban_mobility"],
+    "urban_layer": "transport",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🎵",
+    "hexcode": "1F3B5",
+    "meaning": ["音乐", "听歌", "耳机", "网易云", "spotify"],
+    "emotion": ["放松", "孤独", "沉浸"],
+    "behavior": ["urban_isolation", "solitude", "commute"],
+    "urban_layer": "loneliness",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🎬",
+    "hexcode": "1F3AC",
+    "meaning": ["电影", "电影院", "看片", "视频"],
+    "emotion": ["放松", "逃避"],
+    "behavior": ["escape", "night_routine", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "📷",
+    "hexcode": "1F4F7",
+    "meaning": ["拍照", "相机", "记录", "发朋友圈", "打卡"],
+    "emotion": ["满足", "分享欲"],
+    "behavior": ["social_media", "validation_seeking"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🪴",
+    "hexcode": "1FAB4",
+    "meaning": ["植物", "绿植", "养花", "治愈"],
+    "emotion": ["平静", "满足"],
+    "behavior": ["self_care", "domestic_labor"],
+    "urban_layer": "loneliness",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🐱",
+    "hexcode": "1F431",
+    "meaning": ["猫", "猫咪", "铲屎官", "宠物", "撸猫"],
+    "emotion": ["治愈", "满足", "陪伴"],
+    "behavior": ["pet_companion", "solitude_relief"],
+    "urban_layer": "loneliness",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🐶",
+    "hexcode": "1F436",
+    "meaning": ["狗", "遛狗", "宠物", "陪伴"],
+    "emotion": ["开心", "陪伴"],
+    "behavior": ["pet_companion", "outdoor", "solitude_relief"],
+    "urban_layer": "loneliness",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "⛽",
+    "hexcode": "26FD",
+    "meaning": ["加油站", "加油", "疲惫", "补给", "充电"],
+    "emotion": ["疲惫", "中性"],
+    "behavior": ["refuel", "rest"],
+    "urban_layer": "transport",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🅿️",
+    "hexcode": "1F17F",
+    "meaning": ["停车", "停车场", "找车位", "烦"],
+    "emotion": ["焦躁", "无奈"],
+    "behavior": ["commute", "urban_stress"],
+    "urban_layer": "transport",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🏪",
+    "hexcode": "1F3EA",
+    "meaning": ["便利店", "全家", "罗森", "711", "买东西"],
+    "emotion": ["便利", "中性"],
+    "behavior": ["consumer_behavior", "convenience_seeking"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🏬",
+    "hexcode": "1F3EC",
+    "meaning": ["商场", "百货", "逛街", "消费"],
+    "emotion": ["满足", "空虚"],
+    "behavior": ["consumer_behavior", "retail_therapy"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🍽️",
+    "hexcode": "1F37D",
+    "meaning": ["餐厅", "吃饭", "聚餐", "下馆子"],
+    "emotion": ["满足", "社交"],
+    "behavior": ["consumer_behavior", "social_obligation"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🎂",
+    "hexcode": "1F382",
+    "meaning": ["蛋糕", "生日", "庆祝", "甜食", "仪式感"],
+    "emotion": ["开心", "满足"],
+    "behavior": ["consumer_behavior", "celebration"],
+    "urban_layer": "social",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🍕",
+    "hexcode": "1F355",
+    "meaning": ["披萨", "外卖", "快餐", "聚会"],
+    "emotion": ["满足", "放松"],
+    "behavior": ["food_delivery", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🍔",
+    "hexcode": "1F354",
+    "meaning": ["汉堡", "快餐", "外卖", "麦当劳"],
+    "emotion": ["满足", "便利"],
+    "behavior": ["food_delivery", "consumer_behavior", "convenience_seeking"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🍟",
+    "hexcode": "1F35F",
+    "meaning": ["薯条", "快餐", "外卖", "零食"],
+    "emotion": ["满足", "便利"],
+    "behavior": ["food_delivery", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🥗",
+    "hexcode": "1F957",
+    "meaning": ["沙拉", "减肥", "健康", "轻食", "吃草"],
+    "emotion": ["自律", "痛苦"],
+    "behavior": ["self_care", "body_discipline"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🍫",
+    "hexcode": "1F36B",
+    "meaning": ["巧克力", "甜食", "安慰", "情绪饮食", "治愈"],
+    "emotion": ["满足", "安慰"],
+    "behavior": ["consumer_behavior", "stress_relief"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🍿",
+    "hexcode": "1F37F",
+    "meaning": ["爆米花", "看电影", "追剧", "零食"],
+    "emotion": ["放松", "满足"],
+    "behavior": ["escape", "night_routine", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "👟",
+    "hexcode": "1F45F",
+    "meaning": ["运动鞋", "出门", "走路", "锻炼", "通勤"],
+    "emotion": ["中性", "活力"],
+    "behavior": ["commute", "outdoor", "self_care"],
+    "urban_layer": "transport",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🎒",
+    "hexcode": "1F392",
+    "meaning": ["背包", "上班", "通勤", "学生", "出门"],
+    "emotion": ["中性", "疲惫"],
+    "behavior": ["commute", "work_confinement"],
+    "urban_layer": "transport",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🛎️",
+    "hexcode": "1F6CE",
+    "meaning": ["服务铃", "酒店", "出差", "入住"],
+    "emotion": ["疲惫", "中性"],
+    "behavior": ["business_travel", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "💪",
+    "hexcode": "1F4AA",
+    "meaning": ["肌肉", "加油", "坚持", "健身", "努力"],
+    "emotion": ["自信", "坚定"],
+    "behavior": ["self_care", "body_discipline", "self_improvement"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🫀",
+    "hexcode": "1FAC0",
+    "meaning": ["心脏", "心疼自己", "心累", "心悸"],
+    "emotion": ["焦虑", "疲惫"],
+    "behavior": ["health_anxiety", "burnout"],
+    "urban_layer": "emotion",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🧬",
+    "hexcode": "1F9EC",
+    "meaning": ["DNA", "基因", "天赋", "天生社畜命"],
+    "emotion": ["无奈", "自嘲"],
+    "behavior": ["self_improvement", "work_confinement"],
+    "urban_layer": "labor",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🚶",
+    "hexcode": "1F6B6",
+    "meaning": ["走路", "步行", "散步", "通勤", "最后一段路"],
+    "emotion": ["中性", "疲惫"],
+    "behavior": ["commute", "urban_mobility"],
+    "urban_layer": "transport",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🚧",
+    "hexcode": "1F6A7",
+    "meaning": ["施工", "道路障碍", "堵车", "迟到", "通行受阻"],
+    "emotion": ["焦躁", "无奈"],
+    "behavior": ["commute", "urban_stress"],
+    "urban_layer": "transport",
+    "day_phase": "morning_peak"
+  },
+  {
+    "emoji": "🚏",
+    "hexcode": "1F68F",
+    "meaning": ["公交站", "等车", "通勤", "风雨中等车"],
+    "emotion": ["焦躁", "疲惫"],
+    "behavior": ["commute", "urban_mobility"],
+    "urban_layer": "transport",
+    "day_phase": "morning_peak"
+  },
+  {
+    "emoji": "⚠️",
+    "hexcode": "26A0",
+    "meaning": ["警告", "风险", "注意", "紧急", "出bug了"],
+    "emotion": ["紧张", "焦虑"],
+    "behavior": ["time_pressure", "work_confinement"],
+    "urban_layer": "labor",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🚸",
+    "hexcode": "1F6B8",
+    "meaning": ["儿童过街", "注意行人", "城市道路"],
+    "emotion": ["中性", "警觉"],
+    "behavior": ["commute", "urban_mobility"],
+    "urban_layer": "transport",
+    "day_phase": "morning_peak"
+  },
+  {
+    "emoji": "🛣️",
+    "hexcode": "1F6E3",
+    "meaning": ["高速公路", "长途通勤", "出差", "在路上"],
+    "emotion": ["疲惫", "孤独"],
+    "behavior": ["commute", "business_travel"],
+    "urban_layer": "transport",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🏚️",
+    "hexcode": "1F3DA",
+    "meaning": ["破旧房屋", "租房差", "城中村", "居住焦虑"],
+    "emotion": ["焦虑", "无助"],
+    "behavior": ["financial_stress", "urban_isolation"],
+    "urban_layer": "loneliness",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🏗️",
+    "hexcode": "1F3D7",
+    "meaning": ["工地", "建设", "城市发展", "房价"],
+    "emotion": ["焦虑", "中性"],
+    "behavior": ["urban_stress", "financial_stress"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🏭",
+    "hexcode": "1F3ED",
+    "meaning": ["工厂", "打工", "制造业", "流水线"],
+    "emotion": ["压抑", "麻木"],
+    "behavior": ["work_confinement", "urban_stress"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🏦",
+    "hexcode": "1F3E6",
+    "meaning": ["银行", "贷款", "还款", "房贷", "理财"],
+    "emotion": ["焦虑", "压抑"],
+    "behavior": ["financial_stress", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "💴",
+    "hexcode": "1F4B4",
+    "meaning": ["日元", "工资", "收入", "人民币"],
+    "emotion": ["焦虑", "期待"],
+    "behavior": ["financial_stress", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🪙",
+    "hexcode": "1FA99",
+    "meaning": ["硬币", "零钱", "穷", "省吃俭用"],
+    "emotion": ["焦虑", "无奈"],
+    "behavior": ["financial_stress", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🧾",
+    "hexcode": "1F9FE",
+    "meaning": ["收据", "账单", "消费记录", "报税", "报销"],
+    "emotion": ["焦虑", "烦躁"],
+    "behavior": ["consumer_behavior", "financial_stress"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🔒",
+    "hexcode": "1F512",
+    "meaning": ["锁定", "安全", "封闭", "被困", "无法逃离"],
+    "emotion": ["压抑", "无奈"],
+    "behavior": ["work_confinement", "urban_isolation"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🔓",
+    "hexcode": "1F513",
+    "meaning": ["解锁", "自由", "下班", "解放", "周五"],
+    "emotion": ["自由", "开心"],
+    "behavior": ["leave_work", "rest"],
+    "urban_layer": "labor",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🔗",
+    "hexcode": "1F517",
+    "meaning": ["链接", "关联", "工作链接", "超链接"],
+    "emotion": ["中性", "专注"],
+    "behavior": ["work_confinement", "digital_attachment"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "✂️",
+    "hexcode": "2702",
+    "meaning": ["剪刀", "剪断", "裁切", "切割"],
+    "emotion": ["中性", "果断"],
+    "behavior": ["work_confinement", "organizing"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "📎",
+    "hexcode": "1F4CE",
+    "meaning": ["回形针", "附件", "文件整理", "办公"],
+    "emotion": ["中性", "有序"],
+    "behavior": ["work_confinement", "organizing"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "📌",
+    "hexcode": "1F4CC",
+    "meaning": ["图钉", "标记", "重点", "置顶"],
+    "emotion": ["专注", "焦虑"],
+    "behavior": ["work_confinement", "organizing"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🗑️",
+    "hexcode": "1F5D1",
+    "meaning": ["垃圾桶", "删除", "丢弃", "清理", "删代码"],
+    "emotion": ["解脱", "麻木"],
+    "behavior": ["work_confinement", "organizing"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🖊️",
+    "hexcode": "1F58A",
+    "meaning": ["笔", "签字", "办公", "写报告"],
+    "emotion": ["专注", "疲惫"],
+    "behavior": ["work_confinement", "study"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🕯️",
+    "hexcode": "1F56F",
+    "meaning": ["蜡烛", "独处", "氛围", "寂静夜晚", "熬夜"],
+    "emotion": ["安静", "孤独"],
+    "behavior": ["solitude", "night_routine"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🧸",
+    "hexcode": "1F9F8",
+    "meaning": ["泰迪熊", "陪伴", "独居", "安慰"],
+    "emotion": ["孤独", "安慰"],
+    "behavior": ["solitude_relief", "solitude"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🪞",
+    "hexcode": "1FA9E",
+    "meaning": ["镜子", "自省", "孤独", "面对自己"],
+    "emotion": ["孤独", "反思"],
+    "behavior": ["solitude", "emotional_expression"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🧴",
+    "hexcode": "1F9F4",
+    "meaning": ["护肤品", "自我照顾", "保养", "护肤"],
+    "emotion": ["平静", "自爱"],
+    "behavior": ["self_care", "consumer_behavior"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🧊",
+    "hexcode": "1F9CA",
+    "meaning": ["冰块", "冷饮", "冷静", "冷漠", "心凉"],
+    "emotion": ["冷漠", "平静"],
+    "behavior": ["consumer_behavior", "urban_isolation"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🍩",
+    "hexcode": "1F369",
+    "meaning": ["甜甜圈", "甜食", "治愈", "奖励自己"],
+    "emotion": ["满足", "安慰"],
+    "behavior": ["consumer_behavior", "stress_relief"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🍪",
+    "hexcode": "1F36A",
+    "meaning": ["饼干", "零食", "下午茶", "摸鱼"],
+    "emotion": ["满足", "放松"],
+    "behavior": ["consumer_behavior", "convenience_seeking"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🥐",
+    "hexcode": "1F950",
+    "meaning": ["可颂", "早餐", "便利店", "咖啡伴侣"],
+    "emotion": ["满足", "便捷"],
+    "behavior": ["morning_routine", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🍞",
+    "hexcode": "1F35E",
+    "meaning": ["面包", "早餐", "简单吃", "对付一口"],
+    "emotion": ["便利", "平淡"],
+    "behavior": ["morning_routine", "consumer_behavior", "convenience_seeking"],
+    "urban_layer": "consumption",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🧁",
+    "hexcode": "1F9C1",
+    "meaning": ["纸杯蛋糕", "甜食", "治愈", "小确幸"],
+    "emotion": ["满足", "开心"],
+    "behavior": ["consumer_behavior", "celebration"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "📮",
+    "hexcode": "1F4EE",
+    "meaning": ["邮筒", "邮件", "等待回复", "投递"],
+    "emotion": ["焦虑", "期待"],
+    "behavior": ["work_confinement", "notification_loop"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "📬",
+    "hexcode": "1F4EC",
+    "meaning": ["收到邮件", "新消息", "未读", "收件箱已满"],
+    "emotion": ["焦虑", "忙碌"],
+    "behavior": ["work_confinement", "notification_loop"],
+    "urban_layer": "labor",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🖼️",
+    "hexcode": "1F5BC",
+    "meaning": ["相框", "展示", "朋友圈配图", "美好回忆"],
+    "emotion": ["满足", "分享欲"],
+    "behavior": ["social_media", "validation_seeking"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🧑‍💻",
+    "hexcode": "1F9D1 200D 1F4BB",
+    "meaning": ["程序员", "科技工作者", "数码民工", "IT从业者"],
+    "emotion": ["专注", "疲惫"],
+    "behavior": ["screen_time", "work_confinement", "late_work"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🏳️",
+    "hexcode": "1F3F3",
+    "meaning": ["白旗", "投降", "放弃", "不干了", "撑不住了"],
+    "emotion": ["放弃", "崩溃"],
+    "behavior": ["burnout", "give_up"],
+    "urban_layer": "emotion",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "♾️",
+    "hexcode": "267E",
+    "meaning": ["无限", "无尽加班", "循环", "看不到头"],
+    "emotion": ["无奈", "焦虑"],
+    "behavior": ["late_work", "work_confinement"],
+    "urban_layer": "labor",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🔄",
+    "hexcode": "1F504",
+    "meaning": ["重复", "循环", "每日一样", "日复一日"],
+    "emotion": ["麻木", "疲惫"],
+    "behavior": ["work_confinement", "boreout"],
+    "urban_layer": "labor",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "💭",
+    "hexcode": "1F4AD",
+    "meaning": ["思考泡泡", "胡思乱想", "脑内风暴", "内耗"],
+    "emotion": ["焦虑", "迷茫"],
+    "behavior": ["information_overload", "anxiety"],
+    "urban_layer": "emotion",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🗯️",
+    "hexcode": "1F5EF",
+    "meaning": ["愤怒泡泡", "内心愤怒", "想骂人", "社畜怒火"],
+    "emotion": ["愤怒", "压抑"],
+    "behavior": ["anger", "social_mask"],
+    "urban_layer": "emotion",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "📵",
+    "hexcode": "1F4F5",
+    "meaning": ["禁止手机", "断网", "数字戒断", "想静静"],
+    "emotion": ["焦虑", "渴望安静"],
+    "behavior": ["digital_detox", "urban_isolation"],
+    "urban_layer": "social",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "📴",
+    "hexcode": "1F4F4",
+    "meaning": ["手机关机", "不想被找到", "离线", "失联"],
+    "emotion": ["逃避", "焦虑"],
+    "behavior": ["digital_detox", "social_exhaustion"],
+    "urban_layer": "social",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🧮",
+    "hexcode": "1F9EE",
+    "meaning": ["算盘", "计算", "精打细算", "账单", "预算"],
+    "emotion": ["焦虑", "专注"],
+    "behavior": ["financial_stress", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🤐",
+    "hexcode": "1F910",
+    "meaning": ["闭嘴", "不敢说话", "保持沉默", "职场闭嘴"],
+    "emotion": ["压抑", "紧张"],
+    "behavior": ["social_mask", "social_exhaustion"],
+    "urban_layer": "social",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🥴",
+    "hexcode": "1F974",
+    "meaning": ["晕乎乎", "醉酒", "迷糊", "过劳眩晕"],
+    "emotion": ["迷糊", "疲惫"],
+    "behavior": ["stress_relief", "burnout"],
+    "urban_layer": "emotion",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "😟",
+    "hexcode": "1F61F",
+    "meaning": ["担心", "忧虑", "不安", "焦虑症"],
+    "emotion": ["焦虑", "不安"],
+    "behavior": ["anxiety", "work_confinement"],
+    "urban_layer": "emotion",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "😖",
+    "hexcode": "1F616",
+    "meaning": ["懊恼", "抓狂", "出错", "bug修不好"],
+    "emotion": ["懊恼", "焦虑"],
+    "behavior": ["work_confinement", "problem_solving"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "😔",
+    "hexcode": "1F614",
+    "meaning": ["沉思", "失落", "忧郁", "想太多"],
+    "emotion": ["忧郁", "孤独"],
+    "behavior": ["solitude", "mood_low"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🕛",
+    "hexcode": "1F55B",
+    "meaning": ["12点", "午夜", "还没睡", "加班到深夜"],
+    "emotion": ["疲惫", "焦虑"],
+    "behavior": ["late_work", "insomnia", "night_scroll"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🕐",
+    "hexcode": "1F550",
+    "meaning": ["1点", "凌晨", "失眠", "熬夜", "还在刷手机"],
+    "emotion": ["疲惫", "孤独"],
+    "behavior": ["insomnia", "night_scroll", "late_work"],
+    "urban_layer": "loneliness",
+    "day_phase": "late_night"
+  },
+  {
+    "emoji": "🔖",
+    "hexcode": "1F516",
+    "meaning": ["书签", "标记", "收藏", "稍后看"],
+    "emotion": ["中性", "期待"],
+    "behavior": ["self_improvement", "digital_attachment"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🏷️",
+    "hexcode": "1F3F7",
+    "meaning": ["标签", "分类", "整理", "工作归档"],
+    "emotion": ["有序", "麻木"],
+    "behavior": ["work_confinement", "organizing"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🧷",
+    "hexcode": "1F9F7",
+    "meaning": ["别针", "临时修复", "凑合", "将就"],
+    "emotion": ["无奈", "中性"],
+    "behavior": ["work_confinement", "organizing"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🛑",
+    "hexcode": "1F6D1",
+    "meaning": ["停止", "暂停", "需要休息", "拒绝"],
+    "emotion": ["疲惫", "果断"],
+    "behavior": ["rest", "give_up"],
+    "urban_layer": "transport",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🎗️",
+    "hexcode": "1F397",
+    "meaning": ["提醒丝带", "备忘", "别忘了", "重要"],
+    "emotion": ["焦虑", "警觉"],
+    "behavior": ["time_pressure", "organizing"],
+    "urban_layer": "labor",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🏨",
+    "hexcode": "1F3E8",
+    "meaning": ["酒店", "出差", "暂住", "漂泊"],
+    "emotion": ["疲惫", "孤独"],
+    "behavior": ["business_travel", "urban_isolation"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🧽",
+    "hexcode": "1F9FD",
+    "meaning": ["海绵", "清洁", "家务", "周末打扫"],
+    "emotion": ["疲惫", "满足"],
+    "behavior": ["domestic_labor", "rest"],
+    "urban_layer": "loneliness",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "📡",
+    "hexcode": "1F4E1",
+    "meaning": ["天线", "信号", "连接世界", "远程办公"],
+    "emotion": ["依赖", "中性"],
+    "behavior": ["digital_attachment", "connectivity_anxiety"],
+    "urban_layer": "social",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🎙️",
+    "hexcode": "1F399",
+    "meaning": ["麦克风", "开会发言", "汇报", "表达"],
+    "emotion": ["紧张", "焦虑"],
+    "behavior": ["work_confinement", "social_obligation"],
+    "urban_layer": "labor",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🎚️",
+    "hexcode": "1F39A",
+    "meaning": ["音量调节", "控制", "平衡工作生活"],
+    "emotion": ["中性", "焦虑"],
+    "behavior": ["work_confinement", "self_care"],
+    "urban_layer": "labor",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🤕",
+    "hexcode": "1F915",
+    "meaning": ["头疼", "受伤", "不舒服", "工位头痛"],
+    "emotion": ["疲惫", "痛苦"],
+    "behavior": ["sick", "work_confinement"],
+    "urban_layer": "emotion",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "😣",
+    "hexcode": "1F623",
+    "meaning": ["坚持", "忍耐", "硬撑", "再坚持一下"],
+    "emotion": ["痛苦", "焦虑"],
+    "behavior": ["work_confinement", "hustle"],
+    "urban_layer": "emotion",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🧺",
+    "hexcode": "1F9FA",
+    "meaning": ["洗衣篮", "待洗衣物", "家务堆积", "周末"],
+    "emotion": ["疲惫", "无奈"],
+    "behavior": ["domestic_labor", "rest"],
+    "urban_layer": "loneliness",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🥟",
+    "hexcode": "1F95F",
+    "meaning": ["饺子", "速食", "外卖", "一人食"],
+    "emotion": ["满足", "便利"],
+    "behavior": ["food_delivery", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🍲",
+    "hexcode": "1F372",
+    "meaning": ["火锅", "锅", "热食", "治愈食物"],
+    "emotion": ["满足", "治愈"],
+    "behavior": ["consumer_behavior", "social_obligation"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🍛",
+    "hexcode": "1F35B",
+    "meaning": ["咖喱", "外卖", "快餐", "一人食"],
+    "emotion": ["满足", "便利"],
+    "behavior": ["food_delivery", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🍣",
+    "hexcode": "1F363",
+    "meaning": ["寿司", "外卖", "日料", "犒劳自己"],
+    "emotion": ["满足", "享受"],
+    "behavior": ["food_delivery", "consumer_behavior"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🏏",
+    "hexcode": "1F3CF",
+    "meaning": ["板球", "运动", "休闲", "放松"],
+    "emotion": ["放松", "充实"],
+    "behavior": ["outdoor", "self_care"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🎱",
+    "hexcode": "1F3B1",
+    "meaning": ["台球", "娱乐", "下班后", "放松"],
+    "emotion": ["放松", "社交"],
+    "behavior": ["social_obligation", "stress_relief"],
+    "urban_layer": "social",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🀄",
+    "hexcode": "1F004",
+    "meaning": ["麻将", "娱乐", "社交", "运气"],
+    "emotion": ["兴奋", "放松"],
+    "behavior": ["social_obligation", "escape"],
+    "urban_layer": "social",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🥛",
+    "hexcode": "1F95B",
+    "meaning": ["牛奶", "早餐", "健康", "助眠"],
+    "emotion": ["平静", "依赖"],
+    "behavior": ["morning_routine", "sleep_aid"],
+    "urban_layer": "consumption",
+    "day_phase": "morning"
+  },
+  {
+    "emoji": "🛵",
+    "hexcode": "1F6F5",
+    "meaning": ["电动车", "外卖骑手", "通勤", "两轮车"],
+    "emotion": ["匆忙", "疲惫"],
+    "behavior": ["food_delivery", "commute", "urban_mobility"],
+    "urban_layer": "transport",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🎫",
+    "hexcode": "1F3AB",
+    "meaning": ["票", "门票", "车票", "消费"],
+    "emotion": ["期待", "中性"],
+    "behavior": ["consumer_behavior", "escape"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🎟️",
+    "hexcode": "1F39F",
+    "meaning": ["入场券", "活动", "社交", "被迫参加"],
+    "emotion": ["中性", "疲惫"],
+    "behavior": ["social_obligation", "consumer_behavior"],
+    "urban_layer": "social",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "📦",
+    "hexcode": "1F4E6",
+    "meaning": ["快递", "包裹", "网购", "收货"],
+    "emotion": ["期待", "满足"],
+    "behavior": ["consumer_behavior", "retail_therapy"],
+    "urban_layer": "consumption",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "♨️",
+    "hexcode": "2668",
+    "meaning": ["温泉", "放松", "度假", "治愈"],
+    "emotion": ["放松", "治愈"],
+    "behavior": ["self_care", "escape"],
+    "urban_layer": "consumption",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🎐",
+    "hexcode": "1F390",
+    "meaning": ["风铃", "安静", "夏天", "独处"],
+    "emotion": ["平静", "孤独"],
+    "behavior": ["solitude", "rest"],
+    "urban_layer": "loneliness",
+    "day_phase": "evening"
+  },
+  {
+    "emoji": "🌊",
+    "hexcode": "1F30A",
+    "meaning": ["海浪", "心潮澎湃", "压力山大", "淹没感"],
+    "emotion": ["焦虑", "渺小"],
+    "behavior": ["burnout", "information_overload"],
+    "urban_layer": "emotion",
+    "day_phase": "all_day"
+  },
+  {
+    "emoji": "🎭",
+    "hexcode": "1F3AD",
+    "meaning": ["面具", "表演", "角色扮演", "职场面具", "社畜演技"],
+    "emotion": ["压抑", "虚伪"],
+    "behavior": ["social_mask", "work_confinement"],
+    "urban_layer": "social",
+    "day_phase": "midday"
+  },
+  {
+    "emoji": "🪷",
+    "hexcode": "1FAB7",
+    "meaning": ["莲花", "出淤泥不染", "佛系", "看开"],
+    "emotion": ["平静", "超脱"],
+    "behavior": ["self_care", "lying_flat"],
+    "urban_layer": "emotion",
+    "day_phase": "all_day"
+  }
+]
